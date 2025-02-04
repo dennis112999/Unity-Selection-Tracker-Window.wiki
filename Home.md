@@ -8,8 +8,11 @@
 ---
 
 ## 📌 Features
-✅ Track Object Selection History (Supports GameObjects, Prefabs, Textures, Scripts, and Materials)
-✅ Navigate Back & Forward through previous selections
-
+✅ Track Object Selection History (Supports GameObjects, Prefabs, Textures, Scripts, and Materials)  
+✅ Navigate Back & Forward through previous selections  
+✅ Delete or Clear Selection History at any time  
 
 ---
+
+[📦 Installation](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%93%A6-Installation) | 
+[🚀 Getting Started](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%9A%80-Getting-Started)

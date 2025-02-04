@@ -14,5 +14,5 @@
 
 ---
 
-[📦 Installation](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%93%A6-Installation) | 
+[📦 Installation](https://github.com/dennis112999/Unity-Selection-Tracker-Window/wiki/%F0%9F%93%A6-Installation) | 
 [🚀 Getting Started](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%9A%80-Getting-Started)

@@ -15,5 +15,5 @@
 Now you're ready to track your selections efficiently in Unity! 🚀🎮
 
 ---
-[🏠 Home](https://github.com/dennis112999/Unity-Selection-Tracker-Window/wiki/%F0%9F%8F%A0-Home) | 
+[🏠 Home](https://github.com/dennis112999/Unity-Selection-Tracker-Window/wiki) | 
 [📦 Installation](https://github.com/dennis112999/Unity-Selection-Tracker-Window/wiki/%F0%9F%93%A6-Installation)
